@@ -68,8 +68,3 @@
 
 公开 Issue 的内容对其他人可见。请勿上传身份证件、私人联系方式、私信截图、Cookie 或其他敏感资料。如确需私下提供信息，请先与仓库维护者确认合适的渠道。
 
-## 使用 GitHub Pages 发布
-
-将 `index.html` 和 `README.md` 放在仓库根目录。进入 **Settings → Pages**，在 **Build and deployment** 中选择 **Deploy from a branch**，选择实际存放文件的分支及 `/(root)` 目录并保存。发布完成后使用 Pages 显示的网址访问。具体步骤见 [GitHub Pages 发布源配置指南](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
-
-发布前请核对第三方素材的使用权限、[Git 提交邮箱设置](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address)和仓库的 Issues 功能。公开仓库的内容可能被下载或复制，即使之后移除也无法保证收回已有副本。
